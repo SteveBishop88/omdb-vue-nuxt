@@ -1,75 +1,37 @@
-# Nuxt Minimal Starter
+# OMDb Movie Explorer (Nuxt 4)
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+This project is a high-performance movie discovery application built to demonstrate modern full-stack development patterns in a  reactive web architectures.
 
-## Setup
+## Why This Project?
 
-Make sure to install dependencies:
+*   **Modern Architecture**: Implements the **Nuxt 4 /app directory structure** for better logic encapsulation.
+*   **State Management**: Showcases two distinct patterns—**Pinia** for centralized, complex store logic (Genre Search) and **Nuxt useState** for lightweight, page-specific persistence (Year Search).
+*   **Data Integrity**: Utilizes server-side API routes to handle data fetching and sanitization before it reaches the frontend.
+*   **Developer Experience**: Built with a focus on clean, automated workflows.
 
-```bash
-# npm
-npm install
+## Setup & API Configuration
 
-# pnpm
-pnpm install
+### 1. Get your OMDb API Key
+To run this project locally, you will need a free API key from the Open Movie Database:
+1.  Go to OMDbAPI.com (https://www.omdbapi.com/apikey.aspx).
+2.  Select the FREE tier (1,000 daily requests).
+3.  Enter your email and "Portfolio Project" as the use case.
+4.  Verify the key via the link sent to your email.
 
-# yarn
-yarn install
+### 2. Environment Variables
+Create a .env file in the root directory (this file is ignored by Git for security).
+Inside that file, add: OMDB_API_KEY=your_key_here
 
-# bun
-bun install
-```
+### 3. Installation
+To get the project running on your local machine:
+1. Run: npm install
+2. Run: npm run dev
 
-## Development Server
+## Technical Stack
+*   **Framework**: Nuxt 4 (Vue.js 3)
+*   **State**: Pinia & Nuxt useState
+*   **Styling**: Custom CSS with a focus on responsive, accessible data tables
+*   **Tools**: Git Bash, VS Code (Volar/Vue - Official)
 
-Start the development server on `http://localhost:3000`:
-
-```bash
-# npm
-npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
-```
-
-## Production
-
-Build the application for production:
-
-```bash
-# npm
-npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+---
+*Maintained by William S Bishop*
